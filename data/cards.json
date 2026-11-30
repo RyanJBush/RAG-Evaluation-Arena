@@ -1,0 +1,14 @@
+{
+  "A01": "Aster Dock | Current setup card\nSync interval: 15 minutes.\nStatus lamp: amber.\nExport format: TSV.",
+  "A02": "Aster Dock | Current service card\nReset hold: 8 seconds.\nPairing window: 45 seconds.\nSpare cable: Finch-2.",
+  "A03": "Aster Dock | Archived firmware card (superseded by current firmware)\nQueue limit: 20 jobs.",
+  "A04": "Aster Dock | Current firmware card\nQueue limit: 60 jobs.",
+  "A05": "Aster Dock | Current field circular, west office\nCache lifetime: 6 hours.",
+  "A06": "Aster Dock | Current field circular, east office\nCache lifetime: 12 hours.",
+  "N01": "Nimbus Slate | Current operator card\nSleep delay: 4 minutes.\nBeacon color: violet.\nLog format: NDJSON.",
+  "N02": "Nimbus Slate | Current service card\nRecovery hold: 9 seconds.\nTransfer window: 75 seconds.\nSpare stylus: Lark-7.",
+  "N03": "Nimbus Slate | Archived firmware card (superseded by current firmware)\nBatch limit: 16 records.",
+  "N04": "Nimbus Slate | Current firmware card\nBatch limit: 48 records.",
+  "N05": "Nimbus Slate | Current service bulletin, desk edition\nOffline retention: 3 days.",
+  "N06": "Nimbus Slate | Current service bulletin, field edition\nOffline retention: 5 days."
+}

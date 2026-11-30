@@ -1,0 +1,56 @@
+{
+  "revision": "3191780e91f2468be81a3207618acc459370f95a",
+  "source_sha256": "e992c3d32576f98626a81ba85528050002160a81cee196f4c82553c18393d150",
+  "contexts": {
+    "q01": {
+      "query": "E4107",
+      "ids": [
+        "d01",
+        "d02"
+      ]
+    },
+    "q02": {
+      "query": "how do I get reimbursed for a business trip",
+      "ids": [
+        "d11",
+        "d12"
+      ]
+    },
+    "q03": {
+      "query": "regain access to my account",
+      "ids": [
+        "d03",
+        "d05"
+      ]
+    },
+    "q07": {
+      "query": "analytics queries time out, how to fix",
+      "ids": [
+        "d18",
+        "d05"
+      ]
+    }
+  },
+  "documents": {
+    "d01": "Error E4107 appears when the billing service cannot reach the ledger database. Restart the ledger connector and check the connection pool limit.",
+    "d02": "To reset a forgotten password, open the sign-in page, choose Forgot password, and follow the emailed link within 30 minutes.",
+    "d03": "Account recovery after losing access to your email address requires identity verification through the support portal.",
+    "d04": "The Jaguar rental fleet adds three new electric sedans in March; reservations open to members first.",
+    "d05": "Jaguar populations in the Pantanal wetlands are monitored with camera traps to estimate territory size.",
+    "d06": "A Python virtual environment isolates project dependencies; create one with the venv module and activate it before installing packages.",
+    "d07": "Pythons are non-venomous constrictors that kill prey by coiling around it and tightening their grip.",
+    "d08": "Release 3.8.2 fixes a memory leak in the image resizer and updates the TLS certificate bundle.",
+    "d09": "Purchases over 500 dollars require approval from a department head before the order is placed.",
+    "d10": "Travel costs are repaid when receipts are uploaded to the finance portal within 60 days of returning.",
+    "d11": "Ticket SEC-2291 tracks the rotation of API signing keys scheduled for the first week of December.",
+    "d12": "Rotate encryption keys every 90 days and store old keys in the archive vault for audit purposes.",
+    "d13": "The office kitchen is cleaned on Fridays; please label food kept in the shared refrigerator.",
+    "d14": "The north bank of the river erodes during spring floods, so the footpath along it is closed from April to May.",
+    "d15": "The bank approved the loan application after reviewing the applicant's credit history and income statements.",
+    "d16": "Laptop battery drains quickly when screen brightness is high; enable power saver mode to extend runtime.",
+    "d17": "Remote employees can request a monitor, keyboard, or standing desk through the equipment form.",
+    "d18": "Query timeouts in the analytics warehouse usually come from missing partition filters; add a date filter to the WHERE clause.",
+    "d19": "Slow dashboard loading is often caused by scanning the full events table instead of a single day's partition.",
+    "d20": "Fire drills occur quarterly; assemble at the south parking lot and wait for the warden's all-clear."
+  }
+}

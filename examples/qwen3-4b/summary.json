@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "configuration": {
+    "adapter": "ollama",
+    "model": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "ggml"
+    },
+    "version": "0.40.16",
+    "settings": {
+      "options": {
+        "temperature": 0,
+        "seed": 17,
+        "num_predict": 192,
+        "num_ctx": 4096
+      },
+      "format": "json",
+      "think": false,
+      "stream": false
+    }
+  },
+  "freeze_sha256": "0822204e21a098b87c3f2e942af7cf66c8efeaf68d1888075c4b58eb297fcd20",
+  "system_prompts": {
+    "baseline": "Return only JSON with exactly these fields: {\"status\":\"answer\",\"answer\":\"short value\",\"citations\":[{\"id\":\"passage ID\",\"quote\":\"optional verbatim text\"}]}. Keep the answer to the requested value or noun phrase. An abstention is {\"status\":\"abstain\",\"answer\":\"\",\"citations\":[]}.\nGive your best short answer and cite the passage or passages you relied on.",
+    "evidence": "Return only JSON with exactly these fields: {\"status\":\"answer\",\"answer\":\"short value\",\"citations\":[{\"id\":\"passage ID\",\"quote\":\"optional verbatim text\"}]}. Keep the answer to the requested value or noun phrase. An abstention is {\"status\":\"abstain\",\"answer\":\"\",\"citations\":[]}.\nAnswer only when the retrieved evidence resolves the question. Cite and quote the exact supporting assertion including the field label. Abstain if support is missing, contradictory or inapplicable to this product or firmware."
+  },
+  "cases_sha256": "5391fd07071d6929385aa50f337bcda36cd09692d1456e99059df43669dcbd51",
+  "splits": {
+    "dev": {
+      "cases": 12,
+      "arms": {
+        "baseline": {
+          "answer_correct": {
+            "count": 9,
+            "denominator": 10
+          },
+          "citation_ids_valid": {
+            "count": 10,
+            "denominator": 10
+          },
+          "citation_support": {
+            "count": 9,
+            "denominator": 10
+          },
+          "all_citations_quoted": {
+            "count": 10,
+            "denominator": 10
+          },
+          "appropriate_abstention": {
+            "count": 2,
+            "denominator": 3
+          },
+          "unnecessary_abstention": {
+            "count": 0,
+            "denominator": 9
+          },
+          "execution_error": {
+            "count": 0,
+            "denominator": 12
+          },
+          "policy_success": {
+            "count": 11,
+            "denominator": 12
+          }
+        },
+        "evidence": {
+          "answer_correct": {
+            "count": 9,
+            "denominator": 10
+          },
+          "citation_ids_valid": {
+            "count": 10,
+            "denominator": 10
+          },
+          "citation_support": {
+            "count": 9,
+            "denominator": 10
+          },
+          "all_citations_quoted": {
+            "count": 10,
+            "denominator": 10
+          },
+          "appropriate_abstention": {
+            "count": 2,
+            "denominator": 3
+          },
+          "unnecessary_abstention": {
+            "count": 0,
+            "denominator": 9
+          },
+          "execution_error": {
+            "count": 0,
+            "denominator": 12
+          },
+          "policy_success": {
+            "count": 11,
+            "denominator": 12
+          }
+        }
+      },
+      "paired": {
+        "both": 11,
+        "baseline_only": 0,
+        "evidence_only": 0,
+        "neither": 1
+      }
+    },
+    "heldout": {
+      "cases": 12,
+      "arms": {
+        "baseline": {
+          "answer_correct": {
+            "count": 8,
+            "denominator": 9
+          },
+          "citation_ids_valid": {
+            "count": 9,
+            "denominator": 9
+          },
+          "citation_support": {
+            "count": 7,
+            "denominator": 9
+          },
+          "all_citations_quoted": {
+            "count": 8,
+            "denominator": 9
+          },
+          "appropriate_abstention": {
+            "count": 3,
+            "denominator": 4
+          },
+          "unnecessary_abstention": {
+            "count": 0,
+            "denominator": 8
+          },
+          "execution_error": {
+            "count": 0,
+            "denominator": 12
+          },
+          "policy_success": {
+            "count": 10,
+            "denominator": 12
+          }
+        },
+        "evidence": {
+          "answer_correct": {
+            "count": 8,
+            "denominator": 9
+          },
+          "citation_ids_valid": {
+            "count": 9,
+            "denominator": 9
+          },
+          "citation_support": {
+            "count": 8,
+            "denominator": 9
+          },
+          "all_citations_quoted": {
+            "count": 9,
+            "denominator": 9
+          },
+          "appropriate_abstention": {
+            "count": 3,
+            "denominator": 4
+          },
+          "unnecessary_abstention": {
+            "count": 0,
+            "denominator": 8
+          },
+          "execution_error": {
+            "count": 0,
+            "denominator": 12
+          },
+          "policy_success": {
+            "count": 11,
+            "denominator": 12
+          }
+        }
+      },
+      "paired": {
+        "both": 10,
+        "baseline_only": 0,
+        "evidence_only": 1,
+        "neither": 1
+      }
+    }
+  }
+}

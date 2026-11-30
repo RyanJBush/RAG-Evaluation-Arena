@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "frozen_utc": "2026-11-29T06:04:23.580808+00:00",
+  "sha256": {
+    "data/questions.json": "0ca539dd83d08eb501e88d7c252deba29138b2db8584f0b12235a2bcdf290098",
+    "data/gold.json": "b7281c578420d626c5b9ec95708c7fb7f4de87b4ddca7082f8da7d06dece743d",
+    "data/cards.json": "f8be7485bce58c2949476cda2d99302f6873d2c9b988eb63e7bf41644eb530ad",
+    "data/harness.json": "e23689e60a844d37001b7acb1bf071c68b7a61401ae7d8b722ef02d1997c0996",
+    "RUBRIC.md": "42262845529765dd91fd69f0c8fa5184fea329b382206413522758e4a1021d55",
+    "arena/scoring.py": "3ef6a9c02a5087074a475769e94891a5991ec4a91970a846f33179e8c733c5cc",
+    "arena/fixture.py": "19d4ad1c08484e1b4b5cea0444207185e24c2ce13bea688b9276d52808ce5877",
+    "arena/adapters.py": "6edbaaa60607cae738c7244ed1af521bc5890292e2793f9de2209bf773a40c11",
+    "arena/runner.py": "b67eff489bcc49dc45a76f5ed3b7a88dadf16ac0c63efbafdc3b5d0cbff53f4a"
+  }
+}

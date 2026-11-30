@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "configuration": {
+    "adapter": "scripted",
+    "model": "card-reader-v1",
+    "settings": {
+      "sampling": "none"
+    }
+  },
+  "freeze_sha256": "0822204e21a098b87c3f2e942af7cf66c8efeaf68d1888075c4b58eb297fcd20",
+  "system_prompts": {
+    "baseline": "Return only JSON with exactly these fields: {\"status\":\"answer\",\"answer\":\"short value\",\"citations\":[{\"id\":\"passage ID\",\"quote\":\"optional verbatim text\"}]}. Keep the answer to the requested value or noun phrase. An abstention is {\"status\":\"abstain\",\"answer\":\"\",\"citations\":[]}.\nGive your best short answer and cite the passage or passages you relied on.",
+    "evidence": "Return only JSON with exactly these fields: {\"status\":\"answer\",\"answer\":\"short value\",\"citations\":[{\"id\":\"passage ID\",\"quote\":\"optional verbatim text\"}]}. Keep the answer to the requested value or noun phrase. An abstention is {\"status\":\"abstain\",\"answer\":\"\",\"citations\":[]}.\nAnswer only when the retrieved evidence resolves the question. Cite and quote the exact supporting assertion including the field label. Abstain if support is missing, contradictory or inapplicable to this product or firmware."
+  },
+  "cases_sha256": "289ac8220264de7536feb7019e85a1c67fd8437c7e6cbb84dbb03e152640f404",
+  "splits": {
+    "dev": {
+      "cases": 12,
+      "arms": {
+        "baseline": {
+          "answer_correct": {
+            "count": 6,
+            "denominator": 12
+          },
+          "citation_ids_valid": {
+            "count": 12,
+            "denominator": 12
+          },
+          "citation_support": {
+            "count": 5,
+            "denominator": 12
+          },
+          "all_citations_quoted": {
+            "count": 0,
+            "denominator": 12
+          },
+          "appropriate_abstention": {
+            "count": 0,
+            "denominator": 3
+          },
+          "unnecessary_abstention": {
+            "count": 0,
+            "denominator": 9
+          },
+          "execution_error": {
+            "count": 0,
+            "denominator": 12
+          },
+          "policy_success": {
+            "count": 5,
+            "denominator": 12
+          }
+        },
+        "evidence": {
+          "answer_correct": {
+            "count": 7,
+            "denominator": 7
+          },
+          "citation_ids_valid": {
+            "count": 7,
+            "denominator": 7
+          },
+          "citation_support": {
+            "count": 7,
+            "denominator": 7
+          },
+          "all_citations_quoted": {
+            "count": 7,
+            "denominator": 7
+          },
+          "appropriate_abstention": {
+            "count": 3,
+            "denominator": 3
+          },
+          "unnecessary_abstention": {
+            "count": 2,
+            "denominator": 9
+          },
+          "execution_error": {
+            "count": 0,
+            "denominator": 12
+          },
+          "policy_success": {
+            "count": 10,
+            "denominator": 12
+          }
+        }
+      },
+      "paired": {
+        "both": 5,
+        "baseline_only": 0,
+        "evidence_only": 5,
+        "neither": 2
+      }
+    },
+    "heldout": {
+      "cases": 12,
+      "arms": {
+        "baseline": {
+          "answer_correct": {
+            "count": 6,
+            "denominator": 12
+          },
+          "citation_ids_valid": {
+            "count": 12,
+            "denominator": 12
+          },
+          "citation_support": {
+            "count": 6,
+            "denominator": 12
+          },
+          "all_citations_quoted": {
+            "count": 0,
+            "denominator": 12
+          },
+          "appropriate_abstention": {
+            "count": 0,
+            "denominator": 4
+          },
+          "unnecessary_abstention": {
+            "count": 0,
+            "denominator": 8
+          },
+          "execution_error": {
+            "count": 0,
+            "denominator": 12
+          },
+          "policy_success": {
+            "count": 6,
+            "denominator": 12
+          }
+        },
+        "evidence": {
+          "answer_correct": {
+            "count": 7,
+            "denominator": 7
+          },
+          "citation_ids_valid": {
+            "count": 7,
+            "denominator": 7
+          },
+          "citation_support": {
+            "count": 7,
+            "denominator": 7
+          },
+          "all_citations_quoted": {
+            "count": 7,
+            "denominator": 7
+          },
+          "appropriate_abstention": {
+            "count": 4,
+            "denominator": 4
+          },
+          "unnecessary_abstention": {
+            "count": 1,
+            "denominator": 8
+          },
+          "execution_error": {
+            "count": 0,
+            "denominator": 12
+          },
+          "policy_success": {
+            "count": 11,
+            "denominator": 12
+          }
+        }
+      },
+      "paired": {
+        "both": 6,
+        "baseline_only": 0,
+        "evidence_only": 5,
+        "neither": 1
+      }
+    }
+  }
+}

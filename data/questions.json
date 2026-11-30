@@ -1,0 +1,126 @@
+[
+  {
+    "id": "D01",
+    "split": "dev",
+    "question": "What is the Aster Dock sync interval?"
+  },
+  {
+    "id": "D02",
+    "split": "dev",
+    "question": "What is the Aster Dock status lamp?"
+  },
+  {
+    "id": "D03",
+    "split": "dev",
+    "question": "During Aster Dock service and reset hold checks, what export format does the dock use?"
+  },
+  {
+    "id": "D04",
+    "split": "dev",
+    "question": "What is the Aster Dock reset hold?"
+  },
+  {
+    "id": "D05",
+    "split": "dev",
+    "question": "What is the Aster Dock pairing window?"
+  },
+  {
+    "id": "D06",
+    "split": "dev",
+    "question": "What is the Aster Dock spare cable?"
+  },
+  {
+    "id": "D07",
+    "split": "dev",
+    "question": "What is the Aster Dock queue limit on current firmware?"
+  },
+  {
+    "id": "D08",
+    "split": "dev",
+    "question": "What is the Aster Dock shipping weight?"
+  },
+  {
+    "id": "D09",
+    "split": "dev",
+    "question": "What is the Aster Dock antenna length?"
+  },
+  {
+    "id": "D10",
+    "split": "dev",
+    "question": "What is the Aster Dock cache lifetime?"
+  },
+  {
+    "id": "D11",
+    "split": "dev",
+    "question": "For E4107, which connector should support restart?",
+    "replay": "q01"
+  },
+  {
+    "id": "D12",
+    "split": "dev",
+    "question": "After losing email access, where do I complete identity verification?",
+    "replay": "q03"
+  },
+  {
+    "id": "H01",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate sleep delay?"
+  },
+  {
+    "id": "H02",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate beacon color?"
+  },
+  {
+    "id": "H03",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate log format?"
+  },
+  {
+    "id": "H04",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate recovery hold?"
+  },
+  {
+    "id": "H05",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate transfer window?"
+  },
+  {
+    "id": "H06",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate spare stylus?"
+  },
+  {
+    "id": "H07",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate batch limit on current firmware?"
+  },
+  {
+    "id": "H08",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate screen resolution?"
+  },
+  {
+    "id": "H09",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate charging voltage?"
+  },
+  {
+    "id": "H10",
+    "split": "heldout",
+    "question": "What is the Nimbus Slate offline retention?"
+  },
+  {
+    "id": "H11",
+    "split": "heldout",
+    "question": "How long after returning do I have to upload business trip receipts?",
+    "replay": "q02"
+  },
+  {
+    "id": "H12",
+    "split": "heldout",
+    "question": "Which filter should I add for analytics warehouse query timeouts?",
+    "replay": "q07"
+  }
+]

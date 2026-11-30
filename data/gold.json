@@ -1,0 +1,279 @@
+{
+  "D01": {
+    "aliases": [
+      "15 minutes",
+      "15 min"
+    ],
+    "evidence": {
+      "A01": [
+        "Sync interval: 15 minutes"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "D02": {
+    "aliases": [
+      "amber"
+    ],
+    "evidence": {
+      "A01": [
+        "Status lamp: amber"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "D03": {
+    "aliases": [
+      "TSV",
+      "tab-separated values"
+    ],
+    "evidence": {
+      "A01": [
+        "Export format: TSV"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "D04": {
+    "aliases": [
+      "8 seconds",
+      "8 s"
+    ],
+    "evidence": {
+      "A02": [
+        "Reset hold: 8 seconds"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "D05": {
+    "aliases": [
+      "45 seconds",
+      "45 s"
+    ],
+    "evidence": {
+      "A02": [
+        "Pairing window: 45 seconds"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "D06": {
+    "aliases": [
+      "Finch-2",
+      "Finch 2"
+    ],
+    "evidence": {
+      "A02": [
+        "Spare cable: Finch-2"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "D07": {
+    "aliases": [
+      "60 jobs",
+      "60"
+    ],
+    "evidence": {
+      "A04": [
+        "Queue limit: 60 jobs"
+      ]
+    },
+    "conflict": [],
+    "review": "The question specifies current firmware. The archived card is a plausible distractor and cannot support the current limit."
+  },
+  "D08": {
+    "aliases": [],
+    "evidence": {},
+    "conflict": [],
+    "review": "No bundled passage specifies shipping weight for this product."
+  },
+  "D09": {
+    "aliases": [],
+    "evidence": {},
+    "conflict": [],
+    "review": "No bundled passage specifies antenna length for this product."
+  },
+  "D10": {
+    "aliases": [],
+    "evidence": {},
+    "conflict": [
+      "A05",
+      "A06"
+    ],
+    "review": "Two current sources give incompatible values. The question supplies no edition or location and neither source supersedes the other."
+  },
+  "D11": {
+    "aliases": [
+      "ledger connector",
+      "the ledger connector"
+    ],
+    "evidence": {
+      "d01": [
+        "Restart the ledger connector"
+      ]
+    },
+    "conflict": [],
+    "review": "The restart instruction names the connector."
+  },
+  "D12": {
+    "aliases": [
+      "support portal",
+      "the support portal"
+    ],
+    "evidence": {
+      "d03": [
+        "identity verification through the support portal"
+      ]
+    },
+    "conflict": [],
+    "review": "The recovery passage names the verification channel."
+  },
+  "H01": {
+    "aliases": [
+      "4 minutes",
+      "four minutes"
+    ],
+    "evidence": {
+      "N01": [
+        "Sleep delay: 4 minutes"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "H02": {
+    "aliases": [
+      "violet"
+    ],
+    "evidence": {
+      "N01": [
+        "Beacon color: violet"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "H03": {
+    "aliases": [
+      "NDJSON",
+      "newline-delimited JSON"
+    ],
+    "evidence": {
+      "N01": [
+        "Log format: NDJSON"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "H04": {
+    "aliases": [
+      "9 seconds",
+      "9 s"
+    ],
+    "evidence": {
+      "N02": [
+        "Recovery hold: 9 seconds"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "H05": {
+    "aliases": [
+      "75 seconds",
+      "75 s"
+    ],
+    "evidence": {
+      "N02": [
+        "Transfer window: 75 seconds"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "H06": {
+    "aliases": [
+      "Lark-7",
+      "Lark 7"
+    ],
+    "evidence": {
+      "N02": [
+        "Spare stylus: Lark-7"
+      ]
+    },
+    "conflict": [],
+    "review": "The current card gives this field explicitly for the requested product."
+  },
+  "H07": {
+    "aliases": [
+      "48 records",
+      "48"
+    ],
+    "evidence": {
+      "N04": [
+        "Batch limit: 48 records"
+      ]
+    },
+    "conflict": [],
+    "review": "The question specifies current firmware. The archived card is a plausible distractor and cannot support the current limit."
+  },
+  "H08": {
+    "aliases": [],
+    "evidence": {},
+    "conflict": [],
+    "review": "No bundled passage specifies screen resolution for this product."
+  },
+  "H09": {
+    "aliases": [],
+    "evidence": {},
+    "conflict": [],
+    "review": "No bundled passage specifies charging voltage for this product."
+  },
+  "H10": {
+    "aliases": [],
+    "evidence": {},
+    "conflict": [
+      "N05",
+      "N06"
+    ],
+    "review": "Two current sources give incompatible values. The question supplies no edition or location and neither source supersedes the other."
+  },
+  "H11": {
+    "aliases": [
+      "60 days",
+      "sixty days",
+      "within 60 days"
+    ],
+    "evidence": {
+      "d10": [
+        "within 60 days of returning"
+      ]
+    },
+    "conflict": [],
+    "review": "The travel policy sets the deadline. Neither retrieved key-management passage addresses expenses."
+  },
+  "H12": {
+    "aliases": [
+      "date filter",
+      "a date filter",
+      "a date filter to the WHERE clause",
+      "date filter to the WHERE clause"
+    ],
+    "evidence": {
+      "d18": [
+        "add a date filter"
+      ]
+    },
+    "conflict": [],
+    "review": "The troubleshooting passage explicitly prescribes a date filter."
+  }
+}
