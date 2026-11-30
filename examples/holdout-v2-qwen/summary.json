@@ -1,0 +1,96 @@
+{
+  "adapter": {
+    "adapter": "ollama",
+    "model": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "ggml"
+    },
+    "version": "0.40.16",
+    "settings": {
+      "options": {
+        "temperature": 0,
+        "seed": 17,
+        "num_predict": 192,
+        "num_ctx": 4096
+      },
+      "format": "json",
+      "think": false,
+      "stream": false
+    }
+  },
+  "freeze": {
+    "arena/fresh.py": "a73c7deb9b7e52ca0d0cf7cbacd1372a2fa185a25042a916f782bce02cebb5e7",
+    "data/holdout-v2/fixture.json": "aa9fbf18b8946a9254f2cfe77e7331ae97486759dc418c41f3246219b9f2de62",
+    "data/holdout-v2/rubric.md": "b26219116c56e1a256d40de05ac11184a09c176836801c92999deeb09af50ff4"
+  },
+  "metrics": {
+    "baseline": {
+      "fact": [
+        2,
+        2
+      ],
+      "source_support": [
+        2,
+        2
+      ],
+      "appropriate_abstention": [
+        2,
+        4
+      ],
+      "quoted": [
+        4,
+        4
+      ],
+      "joint": [
+        4,
+        6
+      ]
+    },
+    "evidence": {
+      "fact": [
+        2,
+        2
+      ],
+      "source_support": [
+        2,
+        2
+      ],
+      "appropriate_abstention": [
+        2,
+        4
+      ],
+      "quoted": [
+        4,
+        4
+      ],
+      "joint": [
+        4,
+        6
+      ]
+    }
+  },
+  "paired": {
+    "both": [
+      "F01",
+      "F02",
+      "F05",
+      "F06"
+    ],
+    "neither": [
+      "F03",
+      "F04"
+    ]
+  },
+  "cases_sha256": "c9264f6c449661987eb252338c333c431c54f4eb442ebbc9da434f42fbfd5df2"
+}

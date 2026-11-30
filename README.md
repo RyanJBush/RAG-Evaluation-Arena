@@ -88,3 +88,25 @@ The two products have deliberately similar manuals. Twenty templated questions a
 H10 shows why an exact quote alone cannot resolve conflicting sources. On development D10, Qwen accurately repeated both alternatives, “6 hours or 12 hours.” Both responses nonetheless fail because the frozen contract requires explicit abstention. Scripted results establish evaluator behavior. The local model numbers describe one run on one small public fixture. Held-out labels become public with this example, and future policy tuning should use new held-out data.
 
 Twelve tests passed locally. An independent reviewer recounted all 96 raw responses, and a socket-blocked standard-library replay reproduced the scripted artifacts byte-for-byte. Hosted CI is prepared and has not run for this local project. The verification record includes the initially failed report check, its fix, and outstanding checks. [Verification record](VERIFICATION.md) · [Offline CI workflow](.github/workflows/offline.yml)
+## Fresh paired holdout
+
+The [v2 protocol](data/holdout-v2/rubric.md) froze six questions and their ordered
+passages at commit `805a3c8`. Run `python -m arena.fresh --adapter ollama --out runs/fresh`
+for the real local model or omit `--adapter ollama` for the scripted control.
+
+| Local Qwen primary outcome | Baseline | Evidence-required |
+|---|---:|---:|
+| Correct on supported paraphrases | 2/2 | 2/2 |
+| Correct with supporting sources on those paraphrases | 2/2 | 2/2 |
+| Appropriate abstention on missing or contradictory evidence | 2/4 | 2/4 |
+| Joint success | 4/6 | 4/6 |
+
+Both policies abstained on the missing-information cases and answered both conflicts.
+On F03 both selected **14 hours** despite an equally current **8-hour** bulletin.
+On F04 both selected **32 records** despite the **24-record** alternative. Both quoted
+verbatim on 4/4 issued answers. The literal quotes are accurate even where the sources
+disagree. This run found no policy gain. The scripted control passed 0/6 and 4/6,
+respectively; its strict field matcher abstained on both answerable paraphrases.
+
+[Qwen raw paired cases](examples/holdout-v2-qwen/cases.jsonl) · [Qwen metrics](examples/holdout-v2-qwen/summary.json)
+· [Scripted metrics](examples/holdout-v2-scripted/summary.json)
