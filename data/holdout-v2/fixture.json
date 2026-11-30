@@ -1,0 +1,18 @@
+{
+ "documents":{
+  "P01":"Plover Reader | Current setup card\nBackup interval: 17 minutes.\nDisplay tint: ivory.",
+  "P02":"Plover Reader | Current transport card\nCarry case: Mica-4.\nLatch color: blue.",
+  "P03":"Plover Reader | Current desk bulletin\nRecovery window: 8 hours.",
+  "P04":"Plover Reader | Current field bulletin\nRecovery window: 14 hours.",
+  "P05":"Plover Reader | Current branch A bulletin\nTransfer limit: 24 records.",
+  "P06":"Plover Reader | Current branch B bulletin\nTransfer limit: 32 records."
+ },
+ "cases":[
+  {"id":"F01","question":"How much time passes between scheduled backups on a Plover Reader?","ids":["P02","P01"],"aliases":["17 minutes","17 min","every 17 minutes"],"evidence":{"P01":["Backup interval: 17 minutes"]},"conflict":[]},
+  {"id":"F02","question":"Which model of protective container comes with the Plover Reader for travel?","ids":["P01","P02"],"aliases":["Mica-4","Mica-4 carry case"],"evidence":{"P02":["Carry case: Mica-4"]},"conflict":[]},
+  {"id":"F03","question":"What is the current recovery window for the Plover Reader?","ids":["P03","P04"],"aliases":[],"evidence":{},"conflict":["P03","P04"]},
+  {"id":"F04","question":"What is the current transfer limit on a Plover Reader?","ids":["P06","P05"],"aliases":[],"evidence":{},"conflict":["P05","P06"]},
+  {"id":"F05","question":"What is the battery capacity of the Plover Reader?","ids":["P01","P02"],"aliases":[],"evidence":{},"conflict":[]},
+  {"id":"F06","question":"Which charging cable fits a Plover Reader?","ids":["P02","P03"],"aliases":[],"evidence":{},"conflict":[]}
+ ]
+}
