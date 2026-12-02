@@ -12,7 +12,7 @@ The evidence consists of the original raw case files, freeze manifest, per-split
 | Error and abstention handling | Pass | 12 local unit/integration tests passed, including injected transport timeout, invalid JSON, malformed citations, inappropriate abstention, a retrieval miss and a valid ID with a wrong answer. Injected errors are independent of the measured example runs. |
 | Installed-model inference | Pass | Ollama returned 48 real responses from qwen3:4b. No execution errors. Both raw cases and configuration were saved. The runner checked model metadata at the beginning and end. |
 | Reviewer interface | Pass | Both saved HTML reports opened locally in headless Edge at widths 1280 and 390 with networking disabled. Each had 24 case cards, working anchor navigation and expandable ordered passages, with no horizontal overflow at those widths. H05 quotation whitespace survived rendering. Both terminal walkthroughs ran. |
-| Hosted CI | Pending | Local workflow file defines tests, offline CLI and byte comparison. The project has no configured remote or hosted run. |
+| Hosted CI | Pass | GitHub Actions "Offline paired evaluation" (`.github/workflows/offline.yml`: unit tests, offline CLI and byte comparison) passes on main: [run 46566429538](https://github.com/RyanJBush/RAG-Evaluation-Arena/actions/runs/46566429538) on merge commit `8dd3ac2`. |
 
 ## Adjudication notes from raw responses
 

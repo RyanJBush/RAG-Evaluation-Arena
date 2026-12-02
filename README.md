@@ -87,7 +87,7 @@ The two products have deliberately similar manuals. Twenty templated questions a
 
 H10 shows why an exact quote alone cannot resolve conflicting sources. On development D10, Qwen accurately repeated both alternatives, “6 hours or 12 hours.” Both responses nonetheless fail because the frozen contract requires explicit abstention. Scripted results establish evaluator behavior. The local model numbers describe one run on one small public fixture. Held-out labels become public with this example, and future policy tuning should use new held-out data.
 
-Twelve tests passed locally. An independent reviewer recounted all 96 raw responses, and a socket-blocked standard-library replay reproduced the scripted artifacts byte-for-byte. Hosted CI is prepared and has not run for this local project. The verification record includes the initially failed report check, its fix, and outstanding checks. [Verification record](VERIFICATION.md) · [Offline CI workflow](.github/workflows/offline.yml)
+Twelve tests passed locally. An independent reviewer recounted all 96 raw responses, and a socket-blocked standard-library replay reproduced the scripted artifacts byte-for-byte. Hosted CI ([offline.yml](.github/workflows/offline.yml)) passes on main: [run 46566429538](https://github.com/RyanJBush/RAG-Evaluation-Arena/actions/runs/46566429538) on merge commit `8dd3ac2`. The verification record includes the initially failed report check, its fix, and outstanding checks. [Verification record](VERIFICATION.md) · [Offline CI workflow](.github/workflows/offline.yml)
 ## Fresh paired holdout
 
 The [v2 protocol](data/holdout-v2/rubric.md) froze six questions and their ordered
